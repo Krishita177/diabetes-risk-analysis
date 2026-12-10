@@ -72,7 +72,7 @@ The objective is to transform raw healthcare data into meaningful insights throu
 
 ## Power BI Dashboard
 
-![Diabetes Risk Analysis Dashboard](Dashboard.png)
+![Diabetes Risk Analysis Dashboard](Diabetes_Risk_Dashboard.png)
 
 The dashboard includes:
 
